@@ -31,9 +31,8 @@ daemon=1
 rpcuser=yourusername
 rpcpassword=yourpassword
 rpcport=30450138
-addnode=35.184.244.184 
-addnode=104.198.191.31
-addnode=104.198.228.175
+addnode= 144.217.166.238
+addnode= 54.186.247.70
 ```
 Run on terminal ./Volpd
 
